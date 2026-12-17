@@ -1,6 +1,6 @@
 export const introduction = {
   eyebrow: "UN PETIT COIN DE DOUCEUR",
-  title: "Juste pour toi.",
+  title: "Juste pour toi, ma douceur.",
   subtitle:
     "Les journées ne sont pas toutes roses. Alors voici un peu de douceur, beaucoup d’amour, et moi, tout près de toi.",
   footer: "Tu n’as rien à réussir ici. Juste à être toi.",
